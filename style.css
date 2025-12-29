@@ -1,0 +1,69 @@
+*,html,head {
+    padding: 0;
+    margin: 0;
+}
+
+.input2 {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+#pesan {
+    color: rgb(255, 0, 0);
+}
+
+#password {
+    height: 30px;
+    width: 500px;
+    border: solid black 1px;
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+}
+
+.input1 {
+    width: 100%;
+    height: 100vh;
+}
+
+.input2 {
+    width: 100%;
+    height: 100vh;
+}
+
+#password::placeholder {
+    color: rgb(0, 0, 0)
+}
+
+#username::placeholder {
+    margin-left: 60px;
+    color: rgb(0, 0, 0);
+}
+
+.text {
+    height: 30px;
+    width: 500px;
+    border: solid black 1px;
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+}
+
+#btn1 {
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(42, 60, 224);
+    color: white;
+    height: 30px;
+    width: 500px;
+}
+
+#btn1:hover {
+    background-color: rgb(96, 109, 223);
+    transition: 0.1s ease-in-out;
+    width: 503px;
+    height: 33px;
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script>
+        function tekan() {
+            let user = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+
+            if (user == "admin" && pass == ("admin")) {
+                window.location.href ="https://tv7.lk21official.cc/"
+            } else  if (user == "admin" && pass == "12345") {
+                window.location.href = "https://www.instagram.com/vvip.rill?igsh"
+            }  else if (user == "" && pass == "") {
+                document.getElementById("pesan").innerHTML = "anda belum mengetik username dan password"
+            } else if (user == "") {
+                document.getElementById("pesan").innerHTML = "goblog lu masukin username nya anjing"
+            } else if (pass == "") {
+                document.getElementById("pesan").innerHTML = "goblog lu masukin password nya anjing"
+            } else if (pass == 12345) {
+                window.location.href = "main.html"
+            } else if (pass !== 12345 && pass !== "admin" && user !== "admin" ) {
+                document.getElementById("pesan").innerHTML = "salah bego tolol"
+            }
+               
+        }
+    </script>
+    <div class="input1">        
+        <div class="input2">
+            <div class="input3">
+    
+                <div class="isi">
+                    <input class="text" id="username" placeholder="username" ><br><br>
+                </div>
+                <div class="isi">
+                    <input type="password" id="password" placeholder="password"><br><br>
+                    <nav class="sign-in">
+                        <p id="pesan"></p>
+                        <button id="btn1" onclick="tekan()">LOGIN</button>
+                    </nav>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>
